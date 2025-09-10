@@ -1,0 +1,19 @@
+[project]
+name = "langchaing-rag-1"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain-community>=0.3.0",
+    "langchain>=0.3.27",
+    "python-dotenv>=1.1.1",
+    "langchain-openai>=0.2.0",
+    "unstructured[pdf]>=0.18.11",
+    "chromadb>=1.0.15",
+    "openai>=1.99.1",
+    "tiktoken>=0.10.0",
+    "onnxruntime>=1.22.1",
+    "langchain-chroma>=0.1.0",
+    "pypdf>=5.9.0",
+]
